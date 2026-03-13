@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/EcommerceApi/">
+    <Project Path="EcommerceApi/ApiEcommerce/ApiEcommerce.csproj" />
+  </Folder>
+</Solution>
